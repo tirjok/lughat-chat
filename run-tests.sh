@@ -4,6 +4,10 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$SCRIPT_DIR"
 
+# ── Dependency audit (production closure) ──────────────
+echo "▶ Auditing dependencies reachable from production code..."
+./scripts/audit-deps.sh
+
 # ── Backend tests (pytest inside Docker) ───────────────
 echo "▶ Running backend tests..."
 ./scripts/run-backend-tests.sh "$@"
