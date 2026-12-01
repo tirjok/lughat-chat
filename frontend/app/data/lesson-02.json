@@ -1,9 +1,17 @@
 {
   "id": 2,
   "level": "A1",
-  "title": "The Numbers — الأرقام",
-  "arabicTitle": "الأرقام",
+  "sequence": 2,
+  "title": "Getting to Know One Another — التعارف",
+  "arabicTitle": "التعارف",
   "description": "",
+  "competencies": [
+    "Can read fluently short paragraphs with harakat",
+    "Good understanding of basic introductions",
+    "Ability to ask and respond to 'Where are you from?' in Arabic",
+    "Can use possessive pronouns correctly (e.g., بيـتي، بيـتك، بيـته). Uses genders accordingly in introductions and pronouns",
+    "Can form simple sentences using أنا + verbs (e.g., أنا أدرس). Can use the word (أين) to ask 'where'"
+  ],
   "sections": [
     {
       "type": "dialogue",
@@ -11,19 +19,108 @@
       "content": {
         "scenes": [
           {
-            "label": "Scene 1",
+            "label": "Scene 1: Hamza ↔ Anas (Male-to-Male)",
             "lines": [
               {
-                "speaker": "A",
-                "arabic": "أ",
-                "english": "A",
-                "notes": "n"
+                "speaker": "Hamza",
+                "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ، كَيْفَ حَالُكَ؟",
+                "english": "Peace be upon you and Allah's mercy, how are you?",
+                "notes": "Formal Islamic greeting + asking how (to male)"
               },
               {
-                "speaker": "B",
-                "arabic": "ب",
-                "english": "B",
-                "notes": "n"
+                "speaker": "Anas",
+                "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، أَنَا بِخَيْرٍ، شُكْرًا. مَا اسْمُكَ؟",
+                "english": "And upon you be peace and Allah's mercy and blessings, I am fine, thank you. What is your name?",
+                "notes": "Complete greeting response (adds 'and His blessings') + asking name"
+              },
+              {
+                "speaker": "Hamza",
+                "arabic": "اسْمِي حَمْزَة. وَأنْتَ؟",
+                "english": "My name is Hamza. And you?",
+                "notes": "Introducing name + asking back (to male)"
+              },
+              {
+                "speaker": "Anas",
+                "arabic": "أَنَا أَنَسٌ. مِنْ أَيْنَ أَنْتَ، يَا حَمْزَة؟",
+                "english": "I am Anas. Where are you from, O Hamza?",
+                "notes": "Introducing name + asking origin"
+              },
+              {
+                "speaker": "Hamza",
+                "arabic": "أَنَا مِنْ إسْبَانِيَا. وَأنْتَ؟",
+                "english": "I am from Spain. And you?",
+                "notes": "Stating origin"
+              },
+              {
+                "speaker": "Anas",
+                "arabic": "أَنَا مِنْ بِرِيطَانِيَا. مَاذَا تَفْعَلُ هُنَا؟",
+                "english": "I am from Britain. What are you doing here?",
+                "notes": "Stating origin + asking about current activity"
+              },
+              {
+                "speaker": "Hamza",
+                "arabic": "أَدْرُسُ فِي الْجَامِعَةِ. إِلَى اللِّقَاءِ، أَنَسٌ.",
+                "english": "I study at the university. Until next time, Anas.",
+                "notes": "Stating activity + farewell"
+              },
+              {
+                "speaker": "Anas",
+                "arabic": "إِلَى اللِّقَاءِ، حَمْزَة.",
+                "english": "Until next time, Hamza.",
+                "notes": "Farewell"
+              }
+            ]
+          },
+          {
+            "label": "Scene 2: Asma'a ↔ Alaa (Female-to-Female)",
+            "lines": [
+              {
+                "speaker": "Asma'a",
+                "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ، كَيْفَ حَالُكِ؟",
+                "english": "Peace be upon you and Allah's mercy, how are you?",
+                "notes": "Formal Islamic greeting + asking how (to female) — حَالُكِ uses feminine suffix"
+              },
+              {
+                "speaker": "Alaa",
+                "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، أَنَا بِخَيْرٍ، شُكْرًا. مَا اسْمُكِ؟",
+                "english": "And upon you be peace and Allah's mercy and blessings, I am fine, thank you. What is your name?",
+                "notes": "Complete greeting response + asking name (فeminine) — اسْمُكِ"
+              },
+              {
+                "speaker": "Asma'a",
+                "arabic": "اسْمِي أَسْمَاءُ. وَأنَتِ؟",
+                "english": "My name is Asma'a. And you?",
+                "notes": "Introducing name + asking back (to female) — أنَتِ"
+              },
+              {
+                "speaker": "Alaa",
+                "arabic": "أَنَا عَālِيَةُ. مِنْ أَيْنَ أَنْتِ، أَسْمَاءُ؟",
+                "english": "I am Alaa. Where are you from, Asma'a?",
+                "notes": "Introducing name + asking origin (feminine) — أَنْتِ"
+              },
+              {
+                "speaker": "Asma'a",
+                "arabic": "أَنَا مِنْ أَمْرِيكَا. وَأنَتِ؟",
+                "english": "I am from America. And you?",
+                "notes": "Stating origin"
+              },
+              {
+                "speaker": "Alaa",
+                "arabic": "أَنَا مِنْ أَمْرِيكَا أَيْضًا. مَاذَا تَفْعَلِينَ هُنَا؟",
+                "english": "I am from America too. What are you doing here?",
+                "notes": "Stating origin + asking activity (feminine) — تَفْعَلِينَ"
+              },
+              {
+                "speaker": "Asma'a",
+                "arabic": "أَدْرُسُ فِي الْجَامِعَةِ. إِلَى اللِّقَاءِ، عَālِيَةُ.",
+                "english": "I study at the university. Until next time, Alaa.",
+                "notes": "Stating activity + farewell"
+              },
+              {
+                "speaker": "Alaa",
+                "arabic": "إِلَى اللِّقَاءِ، أَسْمَاءُ.",
+                "english": "Until next time, Asma'a.",
+                "notes": "Farewell"
               }
             ]
           }
@@ -36,32 +133,257 @@
       "content": {
         "categories": [
           {
-            "label": "Numbers",
+            "label": "Question Words",
             "words": [
               {
-                "arabic": "١",
-                "english": "one",
-                "singular": "١"
+                "arabic": "مَا",
+                "english": "what"
               },
               {
-                "arabic": "٢",
-                "english": "two",
-                "singular": "٢"
+                "arabic": "مَاذَا",
+                "english": "what (doing)"
               },
               {
-                "arabic": "٣",
-                "english": "three",
-                "singular": "٣"
+                "arabic": "أَيْنَ",
+                "english": "where"
               },
               {
-                "arabic": "٤",
-                "english": "four",
-                "singular": "٤"
+                "arabic": "مَا اسْمُكَ؟",
+                "english": "what is your name? (male)"
               },
               {
-                "arabic": "٥",
-                "english": "five",
-                "singular": "٥"
+                "arabic": "مَا اسْمُكِ؟",
+                "english": "what is your name? (female)"
+              }
+            ]
+          },
+          {
+            "label": "Countries & Places",
+            "words": [
+              {
+                "arabic": "إسْبَانِيَا",
+                "english": "Spain",
+                "singular": "إسْبَانِيَا"
+              },
+              {
+                "arabic": "بِرِيطَانِيَا",
+                "english": "Britain",
+                "singular": "بِرِيطَانِيَا"
+              },
+              {
+                "arabic": "أَمْرِيكَا",
+                "english": "America",
+                "singular": "أَمْرِيكَا"
+              },
+              {
+                "arabic": "الْهُنَا",
+                "english": "here"
+              },
+              {
+                "arabic": "الْجَامِعَةُ",
+                "english": "university",
+                "singular": "الْجَامِعَةُ",
+                "plural": "الْجَامِعَاتُ"
+              }
+            ]
+          },
+          {
+            "label": "Key Nouns",
+            "words": [
+              {
+                "arabic": "اِسْمٌ",
+                "english": "name",
+                "singular": "اِسْمٌ",
+                "plural": "أَسْمَاءٌ"
+              },
+              {
+                "arabic": "بَيْتٌ",
+                "english": "house",
+                "singular": "بَيْتٌ",
+                "plural": "بُيُوتٌ"
+              },
+              {
+                "arabic": "كِتَابٌ",
+                "english": "book",
+                "singular": "كِتَابٌ",
+                "plural": "كُتُبٌ"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "pronouns",
+      "title": "Possessive Pronouns",
+      "content": {
+        "pronouns": [
+          {
+            "arabic": "بَيْتِي",
+            "english": "my house",
+            "example": "هَذَا بَيْتِي — This is my house"
+          },
+          {
+            "arabic": "بَيْتُكَ",
+            "english": "your house (male)",
+            "example": "أَيْنَ بَيْتُكَ؟ — Where is your house? (male)"
+          },
+          {
+            "arabic": "بَيْتُكِ",
+            "english": "your house (female)",
+            "example": "أَيْنَ بَيْتُكِ؟ — Where is your house? (female)"
+          },
+          {
+            "arabic": "بَيْتُنَا",
+            "english": "our house",
+            "example": "نَحْنُ فِي بَيْتِنَا — We are in our house"
+          },
+          {
+            "arabic": "بَيْتُكُمَا",
+            "english": "your house (dual)",
+            "example": "بَيْتُكُمَا قَرِيبٌ مِنَ الْجَامِعَةِ — Your house (dual) is near the university"
+          },
+          {
+            "arabic": "بَيْتُكُم",
+            "english": "your house (plural)",
+            "example": "بَيْتُكُمْ جَمِيلٌ جِدًّا — Your house (plural) is very beautiful"
+          },
+          {
+            "arabic": "بَيْتُهَا",
+            "english": "her house",
+            "example": "هَذَا بَيْتُهَا — This is her house"
+          },
+          {
+            "arabic": "بَيْتُهُ",
+            "english": "his house",
+            "example": "بَيْتُهُ كَبِيرٌ — His house is big"
+          },
+          {
+            "arabic": "بَيْتُهُمَا",
+            "english": "their house (dual)",
+            "example": "هَذَا بَيْتُهُمَا — This is their house (dual)"
+          },
+          {
+            "arabic": "بَيْتُهُمْ",
+            "english": "their house (male)",
+            "example": "أَيْنَ بَيْتُهُمْ؟ — Where is their house? (male)"
+          },
+          {
+            "arabic": "بَيْتُهُنَّ",
+            "english": "their house (female)",
+            "example": "بَيْتُهُنَّ فِي الْمَدِينَةِ — Their house (female) is in the city"
+          }
+        ]
+      }
+    },
+    {
+      "type": "expressions",
+      "title": "Expressions",
+      "content": {
+        "expressions": [
+          {
+            "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+            "english": "Peace be upon you and Allah's mercy"
+          },
+          {
+            "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+            "english": "And upon you be peace and Allah's mercy and blessings"
+          },
+          {
+            "arabic": "كَيْفَ حَالُكَ؟",
+            "english": "How are you? (to male)"
+          },
+          {
+            "arabic": "كَيْفَ حَالُكِ؟",
+            "english": "How are you? (to female)"
+          },
+          {
+            "arabic": "مَا اسْمُكَ؟",
+            "english": "What is your name? (male)"
+          },
+          {
+            "arabic": "مَا اسْمُكِ؟",
+            "english": "What is your name? (female)"
+          },
+          {
+            "arabic": "اسْمِي ...",
+            "english": "My name is ..."
+          },
+          {
+            "arabic": "مِنْ أَيْنَ أَنْتَ؟",
+            "english": "Where are you from? (male)"
+          },
+          {
+            "arabic": "مِنْ أَيْنَ أَنْتِ؟",
+            "english": "Where are you from? (female)"
+          },
+          {
+            "arabic": "مَاذَا تَفْعَلُ هُنَا؟",
+            "english": "What are you doing here? (male)"
+          },
+          {
+            "arabic": "مَاذَا تَفْعَلِينَ هُنَا؟",
+            "english": "What are you doing here? (female)"
+          },
+          {
+            "arabic": "أَدْرُسُ فِي الْجَامِعَةِ",
+            "english": "I study at the university"
+          },
+          {
+            "arabic": "إِلَى اللِّقَاءِ",
+            "english": "Until next time"
+          }
+        ]
+      }
+    },
+    {
+      "type": "grammar",
+      "title": "Grammar",
+      "content": {
+        "topics": [
+          {
+            "name": "Verb Conjugation (Past / Present / Imperative)",
+            "description": "Arabic verbs have three main forms: past (ماضي), present/future (مضارع), and imperative (مصدر). Understanding these forms is essential for forming sentences.",
+            "examples": [
+              {
+                "arabic": "دَرَسَ / يَدْرُسُ / اِدْرُسْ",
+                "english": "to study — past / present / imperative"
+              },
+              {
+                "arabic": "دَرْسٌ",
+                "english": "lesson (verbal noun / masdar)"
+              }
+            ]
+          },
+          {
+            "name": "Nominal Sentences (الجملة الاسمية)",
+            "description": "A sentence starting with a noun (ism) followed by a predicate (khabar). Common pattern: Pronoun + Noun/Adjective.",
+            "examples": [
+              {
+                "arabic": "أَنَا مِنْ إسْبَانِيَا",
+                "english": "I am from Spain"
+              },
+              {
+                "arabic": "أَنَا مِنْ أَمْرِيكَا",
+                "english": "I am from America"
+              },
+              {
+                "arabic": "أَدْرُسُ فِي الْجَامِعَةِ",
+                "english": "I study at the university"
+              }
+            ]
+          },
+          {
+            "name": "Agent Noun (اسم الفاعل) & Patient Noun (اسم المفعول)",
+            "description": "Arabic derives nouns from verbs: the doer (فاعل) and the receiver (مفعول) of an action.",
+            "examples": [
+              {
+                "arabic": "دَرَسَ → دَارِسٌ (student/one who studies)",
+                "english": "to study → one who studies (agent noun)"
+              },
+              {
+                "arabic": "دُرِسَ → مَدْرُوسٌ (studied/study material)",
+                "english": "to be studied → that which is studied (patient noun)"
               }
             ]
           }
@@ -69,5 +391,252 @@
       }
     }
   ],
-  "activities": []
+  "activities": [
+    {
+      "id": 1,
+      "type": "listen-translate",
+      "title": "Read & Translate the Dialogue",
+      "description": "Read the Arabic dialogue passages, then translate them to English.",
+      "order": 1,
+      "competency_map": {
+        "read_fluently_with_harakat": 0.4,
+        "understand_basic_introductions": 0.3
+      },
+      "max_attempts": 3,
+      "content": {
+        "dialogue": {
+          "scene1": {
+            "label": "Hamza ↔ Alaa (mixed-gender exchange)",
+            "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ، كَيْفَ حَالُكِ؟ — وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، أَنَا بِخَيْرٍ، شُكْرًا. مَا اسْمُكَ؟ — اسْمِي حَمْزَة. وَأَنْتِ؟ — أَنَا عَالِيَةُ. مِنْ أَيْنَ أَنْتَ، حَمْزَة؟ — أَنَا مِنْ إسْبَانِيَا. وَأنْتِ؟ — أَنَا مِنْ أَمْرِيكَا. مَاذَا تَفْعَلُ هُنَا؟ — أَدْرُسُ فِي الْجَامِعَةِ. إِلَى اللِّقَاءِ، عَالِيَةُ. — إِلَى اللِّقَاءِ، حَمْزَة.",
+            "english_expected": "Peace be upon you and Allah's mercy, how are you? — And upon you be peace and Allah's mercy and blessings, I am fine, thank you. What is your name? — My name is Hamza. And you? — I am Alaa. Where are you from, Hamza? — I am from Spain. And you? — I am from America. What are you doing here? — I study at the university. Until next time, Alaa. — Until next time, Hamza."
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "translate-to-arabic",
+      "title": "Translate Sentences to Arabic (House)",
+      "description": "Translate the following English sentences into Arabic, using the correct possessive pronoun with 'house' (بَيْت).",
+      "order": 2,
+      "competency_map": {
+        "use_possessive_pronouns_correctly": 0.6,
+        "use_genders_in_introductions": 0.4
+      },
+      "max_attempts": 3,
+      "content": {
+        "sentences": [
+          {
+            "english": "This is my house.",
+            "arabic_expected": "هَذَا بَيْتِي"
+          },
+          {
+            "english": "Where is your house? (feminine)",
+            "arabic_expected": "أَيْنَ بَيْتُكِ؟"
+          },
+          {
+            "english": "His house is big.",
+            "arabic_expected": "بَيْتُهُ كَبِيرٌ"
+          },
+          {
+            "english": "We are in our house.",
+            "arabic_expected": "نَحْنُ فِي بَيْتِنَا الآنَ"
+          },
+          {
+            "english": "This is her house.",
+            "arabic_expected": "هَلْ هَذَا بَيْتُهَا؟"
+          },
+          {
+            "english": "Your house is beautiful. (plural)",
+            "arabic_expected": "بَيْتُكُمْ جَمِيلٌ جِدًّا"
+          },
+          {
+            "english": "Where is their house?",
+            "arabic_expected": "أَيْنَ بَيْتُهُمْ؟"
+          },
+          {
+            "english": "Your house is in America. (dual)",
+            "arabic_expected": "بَيْتُكُمَا قَرِيبٌ مِنَ الْجَامِعَةِ"
+          },
+          {
+            "english": "Their house is in Spain. (feminine plural)",
+            "arabic_expected": "بَيْتُهُنَّ فِي الْمَدِينَةِ"
+          },
+          {
+            "english": "This is their house. (dual)",
+            "arabic_expected": "هَذَا بَيْتُهُمَا"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "type": "translate-to-arabic",
+      "title": "Translate Sentences to Arabic (Book)",
+      "description": "Translate the following English sentences into Arabic, using the correct possessive pronoun with 'book' (كِتَاب).",
+      "order": 3,
+      "competency_map": {
+        "use_possessive_pronouns_correctly": 0.5,
+        "use_genders_in_introductions": 0.5
+      },
+      "max_attempts": 3,
+      "content": {
+        "sentences": [
+          {
+            "english": "This is my book.",
+            "arabic_expected": "هَذَا كِتَابِي"
+          },
+          {
+            "english": "Where is your book? (male, singular)",
+            "arabic_expected": "أَيْنَ كِتَابُكَ؟"
+          },
+          {
+            "english": "Where is your book? (female, singular)",
+            "arabic_expected": "أَيْنَ كِتَابُكِ؟"
+          },
+          {
+            "english": "His book is new.",
+            "arabic_expected": "كِتَابُهُ جَدِيدٌ"
+          },
+          {
+            "english": "Her book is big.",
+            "arabic_expected": "هَذَا كِتَابُهَا"
+          },
+          {
+            "english": "Our book is new.",
+            "arabic_expected": "كِتَابُنَا كَبِيرٌ"
+          },
+          {
+            "english": "This is your book (dual).",
+            "arabic_expected": "هَذَا كِتَابُكُمَا"
+          },
+          {
+            "english": "Your book is nice. (plural).",
+            "arabic_expected": "كِتَابُكُمْ جَدِيدٌ"
+          },
+          {
+            "english": "Their book is new. (male).",
+            "arabic_expected": "كِتَابُهُمْ جَمِيلٌ"
+          },
+          {
+            "english": "Their book is big. (female).",
+            "arabic_expected": "كِتَابُهُنَّ كَبِيرٌ"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "type": "fill-blank",
+      "title": "Fill in the Possessive Suffix",
+      "description": "Add the correct possessive pronoun suffix to the word بَيْت to form 'My house, Our house, Your house…' etc.",
+      "order": 4,
+      "competency_map": {
+        "use_possessive_pronouns_correctly": 0.7,
+        "use_genders_in_introductions": 0.3
+      },
+      "max_attempts": 3,
+      "content": {
+        "prompt": "Add the correct possessive suffix to بَيْت to match the pronoun.",
+        "pairs": [
+          {
+            "pronoun": "أَنَا",
+            "base": "بَيْت",
+            "answer": "بَيْتِي",
+            "meaning": "my house"
+          },
+          {
+            "pronoun": "نَحْنُ",
+            "base": "بَيْت",
+            "answer": "بَيْتُنَا",
+            "meaning": "our house"
+          },
+          {
+            "pronoun": "أَنْتَ",
+            "base": "بَيْت",
+            "answer": "بَيْتُكَ",
+            "meaning": "your house (male)"
+          },
+          {
+            "pronoun": "أَنْتِ",
+            "base": "بَيْت",
+            "answer": "بَيْتُكِ",
+            "meaning": "your house (female)"
+          },
+          {
+            "pronoun": "أَنْتُمَا",
+            "base": "بَيْت",
+            "answer": "بَيْتُكُمَا",
+            "meaning": "your house (dual)"
+          },
+          {
+            "pronoun": "أَنْتُمْ",
+            "base": "بَيْت",
+            "answer": "بَيْتُكُم",
+            "meaning": "your house (plural)"
+          },
+          {
+            "pronoun": "أَنْتُنَّ",
+            "base": "بَيْت",
+            "answer": "بَيْتُكُنَّ",
+            "meaning": "your house (female plural)"
+          },
+          {
+            "pronoun": "هُوَ",
+            "base": "بَيْت",
+            "answer": "بَيْتُهُ",
+            "meaning": "his house"
+          },
+          {
+            "pronoun": "هِيَ",
+            "base": "بَيْت",
+            "answer": "بَيْتُهَا",
+            "meaning": "her house"
+          },
+          {
+            "pronoun": "هُمَا",
+            "base": "بَيْت",
+            "answer": "بَيْتُهُمَا",
+            "meaning": "their house (dual)"
+          },
+          {
+            "pronoun": "هُمْ",
+            "base": "بَيْت",
+            "answer": "بَيْتُهُمْ",
+            "meaning": "their house (male)"
+          },
+          {
+            "pronoun": "هُنَّ",
+            "base": "بَيْت",
+            "answer": "بَيْتُهُنَّ",
+            "meaning": "their house (female)"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "type": "role-play",
+      "title": "Introduce Yourself in Arabic",
+      "description": "Role-play with your teacher: introduce yourself using what you've learned — your name, where you're from, and what you do.",
+      "order": 5,
+      "competency_map": {
+        "understand_basic_introductions": 0.3,
+        "use_possessive_pronouns_correctly": 0.3,
+        "use_genders_in_introductions": 0.4
+      },
+      "max_attempts": 3,
+      "content": {
+        "scenario": "You meet a new classmate. Introduce yourself in Arabic: state your name, where you are from, and what you study/do. Use the correct gender forms.",
+        "expectedElements": [
+          "Greeting (السلام عليكم)",
+          "Asking how (كيف halu/ha)",
+          "Stating name (اسمي ...)",
+          "Stating origin (من أين أنت / أنا من ...)",
+          "Stating activity (أدرس في ...)",
+          "Farewell (إلى اللقاء)"
+        ]
+      }
+    }
+  ]
 }

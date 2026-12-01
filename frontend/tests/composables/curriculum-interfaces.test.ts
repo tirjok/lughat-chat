@@ -239,21 +239,22 @@ describe('curriculum.ts — Issue 3: Flat items accessor', () => {
 
   describe('curriculum.ts — Issue 5: Migrate 7 remaining lessons', () => {
     describe('cross-lesson ID format consistency', () => {
-      it('a1-02 dialogue IDs follow lesson-prefix format (a1-02-d1, a1-02-d2)', () => {
+      it('a1-02 dialogue IDs follow lesson-prefix format (a1-02-d1 through a1-02-d16)', () => {
         const lesson = getLessonById('a1-02')
         expect(lesson).toBeDefined()
         const dialogueSection = lesson!.sections.find(s => s.name === 'Dialogue')
         const items = dialogueSection!.items
-        expect(items.length).toBe(2)
-        expect(items.map(i => i.id)).toEqual(['a1-02-d1', 'a1-02-d2'])
+        expect(items.length).toBe(16)
+        expect(items.map(i => i.id).slice(0, 2)).toEqual(['a1-02-d1', 'a1-02-d2'])
+        expect(items.map(i => i.id).slice(-2)).toEqual(['a1-02-d15', 'a1-02-d16'])
       })
-
-      it('a1-02 vocabulary IDs follow lesson-prefix format (a1-02-v1 through a1-02-v5)', () => {
+      it('a1-02 vocabulary IDs follow lesson-prefix format (a1-02-v1 through a1-02-v13)', () => {
         const lesson = getLessonById('a1-02')
         const vocabSection = lesson!.sections.find(s => s.name === 'Vocabulary')
         const items = vocabSection!.items
-        expect(items.length).toBe(5)
-        expect(items.map(i => i.id)).toEqual(['a1-02-v1', 'a1-02-v2', 'a1-02-v3', 'a1-02-v4', 'a1-02-v5'])
+        expect(items.length).toBe(13)
+        expect(items.map(i => i.id).slice(0, 5)).toEqual(['a1-02-v1', 'a1-02-v2', 'a1-02-v3', 'a1-02-v4', 'a1-02-v5'])
+        expect(items.map(i => i.id).slice(-3)).toEqual(['a1-02-v11', 'a1-02-v12', 'a1-02-v13'])
       })
 
       it('a2-01 dialogue IDs follow lesson-prefix format (a2-01-d1, a2-01-d2)', () => {
@@ -288,7 +289,7 @@ describe('curriculum.ts — Issue 3: Flat items accessor', () => {
   })
 
   const nonA101Lessons = [
-    'a1-02', 'a2-01', 'a2-02', 'b1-01', 'b2-01', 'c1-01', 'c2-01'
+    'a2-01', 'a2-02', 'b1-01', 'b2-01', 'c1-01', 'c2-01'
   ]
 
   describe('TC-competencies-undefined: non-a1-01 lessons have no competencies field', () => {
@@ -362,7 +363,7 @@ describe('curriculum.ts — Issue 3: Flat items accessor', () => {
     })
 
     const nonA101Lessons = [
-      'a1-02', 'a2-01', 'a2-02', 'b1-01', 'b2-01', 'c1-01', 'c2-01'
+      'a2-01', 'a2-02', 'b1-01', 'b2-01', 'c1-01', 'c2-01'
     ]
 
     describe('TC-03: other lessons return empty array', () => {
